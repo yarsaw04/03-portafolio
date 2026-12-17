@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Sobre mí | Daniel Yar</title>
+<meta name="description" content="Quién es Tu Nombre, qué sabe hacer y su trayectoria.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor barra">
+
+    <a class="marca" href="index.html">DANI</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
+        <li><a href="multimedia.html">Multimedia</a></li>
+        <li><a href="sobre-mi.html" aria-current="page">Sobre mí</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+
+  <header class="contenedor encabezado-pagina">
+    <h1>Sobre mí</h1>
+  </header>
+  <section class="seccion contenedor dos-col" aria-labelledby="titulo-bio">
+    <figure class="marco">
+      <!-- ✏️ EDITA: tu foto (img/retrato.svg → img/tu-foto.jpg) -->
+      <img src="img/retrato.svg" width="1200" height="800" alt="Retrato de Tu Nombre">
+    </figure>
+    <div class="hoja">
+      <h2 id="titulo-bio">Hola, EDISON DANIEL YAR TITUAÑA</h2>
+
+      <p>Soy estudiante universitario con 21 años de edady estudio la carrera de Digital Bussines en la UPS Ecuador.</p>
+
+      <p class="acciones"><a class="boton" href="contacto.html">Trabajemos juntos</a></p>
+    </div>
+  </section>
+
+
+  <section class="seccion contenedor" aria-labelledby="titulo-exp">
+    <div class="titulo-seccion"><h2 id="titulo-exp">Trayectoria</h2></div>
+  
+    <ol class="linea-tiempo">
+      <li><time datetime="2024">2024 – hoy</time><h3>Estudiante</h3><p>UNIVERSIDAD POLITÉCNICA SALESIANA  .</p></li>
+      <li><time datetime="2022">2022 – 2023</time><h3>Estudiante</h3><p>Instituto Tecnológico Cruz Roja Ecuatoriana</p></li>
+      <li><time datetime="2020">2020 – 2022</time><h3>Formación</h3><p>Título "Bachiller en organización ygestión de la secretaria</p></li>
+    </ol>
+  </section>
+</main>
+<footer class="pie">
+  <div class="contenedor pie__interior">
+
+    <p>&copy; 2026 Daniel Yar. Todos los derechos reservados.</p>
+    <nav aria-label="Redes sociales">
+      <ul>
+        <li><a href="https://github.com/TU_USUARIO">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/TU_USUARIO">LinkedIn</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>

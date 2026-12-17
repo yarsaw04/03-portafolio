@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta name="description" content="Galería de imágenes y vídeos de los proyectos de Tu Nombre.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor barra">
+
+    <a class="marca" href="index.html">DANI</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
+        <li><a href="multimedia.html" aria-current="page">Multimedia</a></li>
+        <li><a href="sobre-mi.html">Sobre mí</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+
+  <header class="contenedor encabezado-pagina">
+    <h1>Multimedia</h1>
+    <p class="lead">Imágenes del proceso y vídeos de demostración. Pulsa una imagen para verla en grande.</p>
+  </header>
+
+  <section class="seccion contenedor" aria-labelledby="titulo-galeria">
+    <div class="titulo-seccion"><h2 id="titulo-galeria">Galería de imágenes</h2></div>
+
+    <div class="galeria">
+      <figure class="marco">
+        <button class="ampliable" type="button" aria-label="Ampliar imagen 1"><img src="img/imagen-7.png" width="1200" height="800" loading="lazy" alt="Descripción de la imagen 1"></button>
+        <figcaption>codigo.</figcaption>
+      </figure>
+      <figure class="marco">
+        <button class="ampliable" type="button" aria-label="Ampliar imagen 2"><img src="img/imagen-4.png" width="1200" height="800" loading="lazy" alt="Descripción de la imagen 2"></button>
+        <figcaption>Imagen IA.</figcaption>
+      </figure>
+      <figure class="marco">
+        <button class="ampliable" type="button" aria-label="Ampliar imagen 3"><img src="img/imagen-5.png" width="1200" height="800" loading="lazy" alt="Descripción de la imagen 3"></button>
+        <figcaption>codigo.</figcaption>
+      </figure>
+      <figure class="marco">
+        <button class="ampliable" type="button" aria-label="Ampliar imagen 4"><img src="img/imagen-6.png" width="1200" height="800" loading="lazy" alt="Descripción de la imagen 4"></button>
+        <figcaption>interfaz diseñada en qt designer.</figcaption>
+      </figure>
+      <figure class="marco">
+        <button class="ampliable" type="button" aria-label="Ampliar imagen 5"><img src="img/imagen-7.png" width="1200" height="800" loading="lazy" alt="Descripción de la imagen 5"></button>
+        <figcaption>codigo.</figcaption>
+      </figure>
+      <figure class="marco">
+        <button class="ampliable" type="button" aria-label="Ampliar imagen 6"><img src="img/imagen-2.png" width="1200" height="800" loading="lazy" alt="Descripción de la imagen 6"></button>
+        <figcaption>interfaz funcionando.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  
+
+  <dialog id="visor" aria-label="Imagen ampliada">
+    <img src="" alt="">
+    <p></p>
+    <form method="dialog"><button class="boton boton--lineal">Cerrar</button></form>
+  </dialog>
+</main>
+<footer class="pie">
+  <div class="contenedor pie__interior">
+
+    <p>&copy; 2026 Daniel Yar. Todos los derechos reservados.</p>
+    <nav aria-label="Redes sociales">
+      <ul>
+        <li><a href="https://github.com/TU_USUARIO">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/TU_USUARIO">LinkedIn</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>

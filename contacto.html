@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Contacto | Daniel Yar</title>
+<meta name="description" content="Escribe a Tu Nombre para hablar de un proyecto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor barra">
+
+    <a class="marca" href="index.html">DANI</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
+        <li><a href="multimedia.html">Multimedia</a></li>
+        <li><a href="sobre-mi.html">Sobre mí</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+
+  <header class="contenedor encabezado-pagina">
+    <h1>Contacto</h1>
+    <p class="lead">Cuéntame qué necesitas y te respondo en días laborables.</p>
+  </header>
+  <section class="seccion contenedor contacto">
+
+    <form id="form-contacto" class="hoja" action="https://formspree.io/f/TU_ID" method="post" aria-labelledby="titulo-form" novalidate>
+      <h2 id="titulo-form">Enviar un mensaje</h2>
+      <div class="campo"><label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" autocomplete="name" required></div>
+      <div class="campo"><label for="email">Correo electrónico</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      <div class="campo"><label for="asunto">Motivo</label>
+        <select id="asunto" name="asunto">
+          <option>Proyecto nuevo</option><option>Colaboración</option><option>Oferta de trabajo</option><option>Otro</option>
+        </select></div>
+      <div class="campo"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" required></textarea></div>
+  
+      <fieldset class="grupo" id="grupo-respuesta">
+        <legend>¿Cómo prefieres que te responda?</legend>
+        <label class="opcion"><input type="radio" name="respuesta" value="correo">correo electrónico</label>
+        <label class="opcion"><input type="radio" name="respuesta" value="telefono"> llamada telefónica</label>
+        <label class="opcion"><input type="radio" name="respuesta" value="whatsapp"> WhatsApp</label>
+      </fieldset>
+      <fieldset class="grupo" id="grupo-intereses">
+        <legend>¿Qué te interesa? <span class="ayuda">(elige al menos 2)</span></legend>
+        <label class="opcion"><input type="checkbox" name="interes" value="diseno"> Diseño web</label>
+        <label class="opcion"><input type="checkbox" name="interes" value="desarrollo"> Desarrollo a medida</label>
+        <label class="opcion"><input type="checkbox" name="interes" value="mantenimiento"> Mantenimiento</label>
+        <label class="opcion"><input type="checkbox" name="interes" value="consultoria"> Consultoría</label>
+      </fieldset>
+      <button class="boton" type="submit">Enviar mensaje</button>
+    </form>
+
+    <aside class="hoja" aria-labelledby="titulo-datos">
+      <h2 id="titulo-datos">Otras formas</h2>
+
+      <address>
+        <p>Correo: <a href="mailto:tucorreo@ejemplo.com">danielyar98.com</a></p>
+        <p>Teléfono: <a href="tel:+593000000000">+593 979149320</a></p>
+        <p>Ubicación: Quito, Ecuador</p>
+      </address>
+      <ul class="lista-simple">
+        <li><a href="https://github.com/TU_USUARIO">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/TU_USUARIO">LinkedIn</a></li>
+
+      </ul>
+    </aside>
+  </section>
+  <dialog id="modal-errores" class="modal-error" aria-labelledby="modal-titulo">
+    <h2 id="modal-titulo">Error en el formulario</h2>
+    <p>No se pudo enviar. Corrige lo siguiente:</p>
+    <ul></ul>
+    <form method="dialog"><button class="boton">Corregir</button></form>
+  </dialog>
+</main>
+<footer class="pie">
+  <div class="contenedor pie__interior">
+>
+    <p>&copy; 2026 Daniel Yar. Todos los derechos reservados.</p>
+    <nav aria-label="Redes sociales">
+      <ul>
+        <li><a href="https://github.com/TU_USUARIO">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/TU_USUARIO">LinkedIn</a></li>
+
+      </ul>
+    </nav>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>
